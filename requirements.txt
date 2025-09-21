@@ -1,0 +1,8 @@
+flask
+python-dotenv
+openai
+langchain
+faiss-cpu
+sentence-transformers
+pypdf  # برای خواندن PDFها
+tiktoken
